@@ -1,38 +1,39 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071a33,100:1d70c9&height=200&section=header&text=Rafael%20Azize&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=18" alt="header" />
+![Rafael Azize — Desenvolvedor Full Stack | Produtos digitais, automação e integrações](./assets/profile-header.svg)
+
+## Sobre mim
+
+Sou desenvolvedor Full Stack e atuo na construção de produtos digitais, sistemas de gestão e automações. Meu foco é transformar necessidades reais em soluções web funcionais, intuitivas e eficientes — da interface à integração com APIs e bancos de dados.
+
+Na **VENXIA**, desenvolvo soluções com foco em tecnologia, experiência do usuário e melhoria de processos.
+
+## Tecnologias e conhecimentos
+
+| Área | Tecnologias |
+| :--- | :--- |
+| Front-end | HTML · CSS · JavaScript · TypeScript · React |
+| Back-end e integrações | Node.js · Express · Python · APIs REST |
+| Banco de dados | PostgreSQL · Neon · Firebase |
+| Desenvolvimento e deploy | Git · GitHub · Vercel · Render |
+
+## Projetos em destaque
+
+| Projeto | O que entrega |
+| :--- | :--- |
+| **[Conecta RAPS](https://github.com/Rafael-Azize9/conecta-raps-FACIBI)** | Guia web interativo de serviços de saúde mental da Serra da Ibiapaba, com mapa territorial, busca, filtros e design responsivo. |
+| **[VENXIA — Website](https://github.com/Rafael-Azize9/venxia-page)** | Presença digital da VENXIA, com apresentação da marca e de suas soluções tecnológicas. |
+| **[VENXIA — Página de links](https://github.com/Rafael-Azize9/links-venxia)** | Hub de contato responsivo, com compartilhamento, instalação como app e recursos de acessibilidade. |
+
+## Áreas de atuação
+
+- Desenvolvimento de aplicações web e plataformas SaaS.
+- Automação de processos e integração entre sistemas.
+- Produtos digitais, dashboards e interfaces responsivas.
+
+## Contato
+
+<p>
+  <a href="https://venxia-page.vercel.app"><img src="https://img.shields.io/badge/VENXIA-172B4D?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Website VENXIA"></a>
+  <a href="mailto:rafael.azize9@gmail.com"><img src="https://img.shields.io/badge/E--mail-172B4D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail"></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=1D70C9&center=true&vCenter=true&width=600&lines=Construindo+interfaces+web+limpas;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+TypeScript;React+%C2%B7+Node.js+%C2%B7+Python" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://media1.tenor.com/m/HiiuXL9dNroAAAAd/naruto-pain.gif" width="260" alt="Pain - Naruto" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,py,git&theme=dark" alt="skills" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafael-Azize9&hide_border=true&background=071a33&ring=1D70C9&fire=39B9FF&currStreakLabel=39B9FF&sideLabels=C6D5E5&dates=8AA0B8&border=0" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafael-Azize9/Rafael-Azize9/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rafael-Azize9/Rafael-Azize9/output/github-contribution-grid-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Rafael-Azize9/Rafael-Azize9/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="mailto:rafael.azize9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-071a33?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-</p>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d70c9,100:071a33&height=100&section=footer" alt="footer" />
-</p>
+[Website VENXIA](https://venxia-page.vercel.app) · [E-mail](mailto:rafael.azize9@gmail.com)
