@@ -20,8 +20,6 @@ Na **VENXIA**, desenvolvo soluções com foco em tecnologia, experiência do usu
 | Projeto | O que entrega |
 | :--- | :--- |
 | **[Conecta RAPS](https://github.com/Rafael-Azize9/conecta-raps-FACIBI)** | Guia web interativo de serviços de saúde mental da Serra da Ibiapaba, com mapa territorial, busca, filtros e design responsivo. |
-| **[VENXIA — Website](https://github.com/Rafael-Azize9/venxia-page)** | Presença digital da VENXIA, com apresentação da marca e de suas soluções tecnológicas. |
-| **[VENXIA — Página de links](https://github.com/Rafael-Azize9/links-venxia)** | Hub de contato responsivo, com compartilhamento, instalação como app e recursos de acessibilidade. |
 
 ## Áreas de atuação
 
