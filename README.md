@@ -15,12 +15,6 @@ Na **VENXIA**, desenvolvo soluções com foco em tecnologia, experiência do usu
 | Banco de dados | PostgreSQL · Neon · Firebase |
 | Desenvolvimento e deploy | Git · GitHub · Vercel · Render |
 
-## Projetos em destaque
-
-| Projeto | O que entrega |
-| :--- | :--- |
-| **[Conecta RAPS](https://github.com/Rafael-Azize9/conecta-raps-FACIBI)** | Guia web interativo de serviços de saúde mental da Serra da Ibiapaba, com mapa territorial, busca, filtros e design responsivo. |
-
 ## Áreas de atuação
 
 - Desenvolvimento de aplicações web e plataformas SaaS.
