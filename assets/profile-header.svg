@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Rafael Azize — Desenvolvedor Full Stack</title>
+  <desc id="desc">Cabeçalho em azul-marinho e violeta, com monograma geométrico.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0A1325"/>
+      <stop offset=".62" stop-color="#111F3F"/>
+      <stop offset="1" stop-color="#242255"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#4CAEFF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8AA9DF" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1000" height="260" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <rect x="660" width="340" height="260" fill="url(#grid)"/>
+    <path d="M640 260L900 0H1000V260Z" fill="#4F83E8" opacity=".06"/>
+    <circle cx="852" cy="130" r="174" fill="none" stroke="#669DFF" stroke-opacity=".13"/>
+    <circle cx="852" cy="130" r="119" fill="none" stroke="#669DFF" stroke-opacity=".20"/>
+    <circle cx="852" cy="130" r="88" fill="#0B1329" stroke="#566DAD" stroke-opacity=".52"/>
+    <path d="M799 164V94h38c18 0 29 10 29 24 0 14-10 23-24 25l26 21h-26l-26-25h-1v25zM815 109v18h20c9 0 14-3 14-9s-5-9-14-9z" fill="#F5F8FF"/>
+    <path d="M860 164l28-70h18l28 70h-19l-6-16h-26l-6 16zm28-30h16l-8-22z" fill="url(#accent)"/>
+    <path d="M52 43H102" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <text x="52" y="77" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="17" letter-spacing="2.2" fill="#9ACDFF">DESENVOLVEDOR FULL STACK</text>
+    <text x="48" y="145" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#F5F8FF" letter-spacing="-2.7">Rafael Azize</text>
+    <text x="52" y="185" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#D1DBF0">Produtos digitais, automação e integrações.</text>
+    <text x="52" y="224" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#96A9CA">Tecnologia aplicada a problemas reais.</text>
+    <rect x="0" y="255" width="1000" height="5" fill="url(#accent)"/>
+  </g>
+  <rect x=".5" y=".5" width="999" height="259" rx="18" fill="none" stroke="#8B9FE4" stroke-opacity=".25"/>
+</svg>
