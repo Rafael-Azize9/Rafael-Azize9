@@ -1,15 +1,17 @@
 # Rafael Azize
 
-**Desenvolvedor Full Stack | Tecnologia e automação**
+### Desenvolvedor Full Stack
 
-Desenvolvo aplicações web, sistemas de gestão e soluções digitais na **VENXIA**, com foco em eficiência e experiência do usuário.
+*Tecnologia, automação e produtos digitais.*
 
-### Tecnologias
+Desenvolvo soluções web e sistemas de gestão na **VENXIA**.
 
-- **Front-end:** React, TypeScript, JavaScript, HTML e CSS
-- **Back-end:** Node.js, Express, Python e APIs REST
-- **Dados e deploy:** PostgreSQL, Firebase, Git, Vercel e Render
+---
 
-### Contato
+#### Tecnologias
+
+`React` · `TypeScript` · `JavaScript` · `Node.js` · `Python` · `PostgreSQL` · `Firebase`
+
+#### Contato
 
 [VENXIA](https://venxia-page.vercel.app) · [E-mail](mailto:rafael.azize9@gmail.com)
